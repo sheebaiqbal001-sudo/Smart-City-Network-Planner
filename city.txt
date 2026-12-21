@@ -1,0 +1,48 @@
+18 29
+Central_Hospital H
+North_Hospital H
+East_Clinic H
+Sector_A N
+Sector_B N
+Sector_C N
+Sector_D N
+Blue_Market N
+Green_Market N
+City_University N
+Tech_Park N
+Railway_Station N
+Airport N
+Sports_Complex N
+Old_Town N
+River_Bridge N
+Industrial_Area N
+Fire_HQ N
+Central_Hospital Sector_A 2.0
+Central_Hospital Old_Town 3.5
+Central_Hospital City_University 4.2
+North_Hospital Sector_B 1.8
+North_Hospital Sector_C 3.0
+North_Hospital Railway_Station 4.5
+East_Clinic Sector_D 1.6
+East_Clinic Blue_Market 2.7
+Sector_A Sector_B 2.4
+Sector_A Blue_Market 1.9
+Sector_A Old_Town 2.2
+Sector_B Sector_C 1.7
+Sector_B Green_Market 2.6
+Sector_C Tech_Park 2.1
+Sector_C Sports_Complex 3.3
+Sector_D Green_Market 2.0
+Sector_D Airport 5.0
+Blue_Market Green_Market 1.4
+Blue_Market City_University 2.5
+Green_Market City_University 1.8
+City_University Tech_Park 2.0
+City_University Railway_Station 3.1
+Tech_Park Industrial_Area 2.8
+Railway_Station Airport 6.0
+Railway_Station River_Bridge 2.3
+Airport Industrial_Area 4.0
+Sports_Complex River_Bridge 2.2
+Old_Town Fire_HQ 2.6
+River_Bridge Fire_HQ 1.5
